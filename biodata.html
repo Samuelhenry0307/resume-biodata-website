@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bio-data | Samuel Henry — Resume &amp; Bio-data</title>
+  <meta name="description" content="Bio-data of Samuel Henry.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body data-page="biodata">
+  <div class="site-shell">
+    <aside class="side-rail" id="sideRail" aria-label="Primary navigation">
+      <a href="index.html" class="brand">
+        <span class="monogram">SH</span>
+        <span><strong>Samuel Henry</strong><small>B.Tech CSE &bull; Portfolio</small></span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" data-route="home"><span>Home</span><em>01</em></a>
+        <a href="resume.html" data-route="resume"><span>Resume</span><em>02</em></a>
+        <a href="biodata.html" data-route="biodata" class="active"><span>Bio-data</span><em>03</em></a>
+        <a href="contact.html" data-route="contact"><span>Contact</span><em>04</em></a>
+      </nav>
+      <div class="rail-card">
+        <span class="eyebrow">Quick Profile</span>
+        <p><strong>Program:</strong> B.Tech Computer Science</p>
+        <p><strong>CGPA:</strong> 8.1 / 10</p>
+        <p><strong>Location:</strong> Bengaluru, India</p>
+      </div>
+      <div class="rail-foot">
+        <button type="button" id="themeToggle" class="btn btn-soft" aria-label="Toggle light or dark theme">&#9789; Theme</button>
+      </div>
+    </aside>
+
+    <div class="mobile-bar">
+      <a href="index.html" class="mobile-brand"><span class="monogram">SH</span> Samuel Henry</a>
+      <button type="button" id="menuBtn" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+
+    <main class="stage">
+      <div class="page-bar">
+        <div><span class="eyebrow">Personal Profile</span><h1>Bio-data</h1></div>
+        <button type="button" id="printBtn" class="btn btn-primary">Print Bio-data</button>
+      </div>
+
+      <section class="two-col reveal">
+        <article class="card">
+          <span class="eyebrow">Section A</span>
+          <h3>Personal Details</h3>
+          <table class="kv-table">
+            <tbody>
+              <tr><th>Full name</th><td>Samuel Henry</td></tr>
+              <tr><th>Father&rsquo;s name</th><td>Henry A</td></tr>
+              <tr><th>Mother&rsquo;s name</th><td>Vani Henry</td></tr>
+              <tr><th>Date of birth</th><td>03 July 2006</td></tr>
+              <tr><th>Gender</th><td>Male</td></tr>
+              <tr><th>Nationality</th><td>Indian</td></tr>
+              <tr><th>Marital status</th><td>Single</td></tr>
+              <tr><th>Blood group</th><td>O+</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="card">
+          <span class="eyebrow">Section B</span>
+          <h3>Contact &amp; Other Details</h3>
+          <table class="kv-table">
+            <tbody>
+              <tr><th>Address</th><td>Regency La Magada, Hennur Bagalur Main Road, Bengaluru, Karnataka 560043</td></tr>
+              <tr><th>Phone</th><td>+91 77952 34949</td></tr>
+              <tr><th>Email</th><td>samuelhenry1010@gmail.com</td></tr>
+              <tr><th>Languages known</th><td>English, Hindi, Kannada, Tamil</td></tr>
+              <tr><th>Hobbies</th><td>Music, football</td></tr>
+              <tr><th>Strengths</th><td>Discipline, curiosity, adaptability</td></tr>
+            </tbody>
+          </table>
+        </article>
+      </section>
+
+      <section class="card declaration reveal">
+        <span class="eyebrow">Section C</span>
+        <h3>Declaration</h3>
+        <p>I hereby declare that the information furnished above is true and correct to the best of my knowledge and belief.</p>
+        <div class="declaration-foot">
+          <p><strong>Place:</strong> Bengaluru</p>
+          <p><strong>Date:</strong> <span id="todayDate"></span></p>
+          <p><strong>Signature:</strong> Samuel Henry</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-foot">&copy; 2026 Samuel Henry &bull; Built with HTML, CSS, jQuery &amp; JavaScript &bull; Web Technology Lab</footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>

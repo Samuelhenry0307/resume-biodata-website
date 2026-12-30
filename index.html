@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Samuel Henry — Resume &amp; Bio-data</title>
+  <meta name="description" content="Multi-page Resume and Bio-data website of Samuel Henry, built with HTML, CSS, jQuery and JavaScript.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body data-page="home">
+  <div class="site-shell">
+    <aside class="side-rail" id="sideRail" aria-label="Primary navigation">
+      <a href="index.html" class="brand">
+        <span class="monogram">SH</span>
+        <span><strong>Samuel Henry</strong><small>B.Tech CSE &bull; Portfolio</small></span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" data-route="home" class="active"><span>Home</span><em>01</em></a>
+        <a href="resume.html" data-route="resume"><span>Resume</span><em>02</em></a>
+        <a href="biodata.html" data-route="biodata"><span>Bio-data</span><em>03</em></a>
+        <a href="contact.html" data-route="contact"><span>Contact</span><em>04</em></a>
+      </nav>
+      <div class="rail-card">
+        <span class="eyebrow">Quick Profile</span>
+        <p><strong>Program:</strong> B.Tech Computer Science</p>
+        <p><strong>CGPA:</strong> 8.1 / 10</p>
+        <p><strong>Location:</strong> Bengaluru, India</p>
+      </div>
+      <div class="rail-foot">
+        <button type="button" id="themeToggle" class="btn btn-soft" aria-label="Toggle light or dark theme">&#9789; Theme</button>
+      </div>
+    </aside>
+
+    <div class="mobile-bar">
+      <a href="index.html" class="mobile-brand"><span class="monogram">SH</span> Samuel Henry</a>
+      <button type="button" id="menuBtn" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+
+    <main class="stage">
+      <div class="page-bar">
+        <div><span class="eyebrow">Welcome</span><h1>Home</h1></div>
+        <a href="resume.html" class="btn btn-primary">View Resume &rarr;</a>
+      </div>
+
+      <section class="hero card reveal">
+        <div class="hero-copy">
+          <span class="tag">Available for internships &amp; projects</span>
+          <h2>Hi, I&rsquo;m <span class="gradient">Samuel Henry</span>.</h2>
+          <p class="typed-line"><span id="typed"></span><span class="cursor">|</span></p>
+          <p class="lead">A third-year Computer Science student who enjoys turning ideas into clean, fast and friendly websites. Explore my resume and bio-data, or send me a message.</p>
+          <div class="btn-row">
+            <a href="resume.html" class="btn btn-primary">Open Resume</a>
+            <a href="biodata.html" class="btn btn-soft">Read Bio-data</a>
+            <a href="contact.html" class="btn btn-ghost">Contact Me</a>
+          </div>
+        </div>
+        <div class="avatar-card" aria-label="Initials SH">
+          <div class="avatar-ring"><span>SH</span></div>
+          <p>HTML5 &bull; CSS3 &bull; jQuery &bull; JavaScript</p>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="card stat reveal"><strong data-count="8">0</strong><span>Projects built</span></div>
+        <div class="card stat reveal"><strong data-count="1">0</strong><span>Internships</span></div>
+        <div class="card stat reveal"><strong data-count="8.1">0</strong><span>CGPA / 10</span></div>
+        <div class="card stat reveal"><strong data-count="3">0</strong><span>Websites hosted</span></div>
+      </section>
+
+      <section class="two-col">
+        <article class="card reveal">
+          <span class="eyebrow">About</span>
+          <h3>What I work on</h3>
+          <p>I like building accessible interfaces and practical full-stack applications. My current focus is responsive front-end design, form validation, and PHP-backed web workflows.</p>
+          <ul class="tick-list">
+            <li>Semantic HTML5 and modern responsive CSS</li>
+            <li>Interactive UI with jQuery and vanilla JavaScript</li>
+            <li>Cloud deployment with GitHub Pages and PHP hosting</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <span class="eyebrow">Tech Stack</span>
+          <h3>Core skills</h3>
+          <div class="skill"><div><span>HTML &amp; CSS</span><span>92%</span></div><div class="bar"><i data-width="92"></i></div></div>
+          <div class="skill"><div><span>JavaScript / jQuery</span><span>85%</span></div><div class="bar"><i data-width="85"></i></div></div>
+          <div class="skill"><div><span>PHP &amp; MySQL</span><span>78%</span></div><div class="bar"><i data-width="78"></i></div></div>
+          <div class="skill"><div><span>Python / Java</span><span>80%</span></div><div class="bar"><i data-width="80"></i></div></div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-foot">&copy; 2026 Samuel Henry &bull; Built with HTML, CSS, jQuery &amp; JavaScript &bull; Web Technology Lab</footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>
